@@ -26,3 +26,8 @@ NOTE: This seem to appear undetected when there is already an existing mapping.
 "xdotool key --clearmodifiers alt+g"
   b:8
 ```
+5. Add shortcut to [switch audio output device](https://github.com/jemshad/switch-audio-device)
+```
+"$HOME/bin/switch-audio.py"
+  shift+control+s
+```
