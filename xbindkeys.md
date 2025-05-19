@@ -11,6 +11,7 @@ Setup shortcuts on extra mouse buttons
 
 #### Steps
 1. Run `xev event button` to make sure all mouse buttons are recognized and also to get the numbers that correspond to the buttons. Scroll wheel left and right seems to be `button 6` and `button 7`. 
+
 NOTE: This seem to appear undetected when there is already an existing mapping.
 1. In `~/.xbindkeysrc`, add lines for button 6 and button 7
 ```
